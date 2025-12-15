@@ -1,0 +1,14 @@
+SFCW Dataset Metadata Summary
+==================================================
+Created: 2025-12-11T15:00:36.234098
+Dataset path: /mnt/home/taha.hussain@ad.five-d.ai/Dataset/data/dataset
+Model range: [1, 1400]
+Configurations: ['original', 'aug1', 'aug2', 'aug3', 'aug4']
+
+Statistics:
+--------------------
+Models found: 1400
+File pairs: 7000
+Total samples: 61,852,000
+Total size: 108.01 GB
+Configurations found: ['original', 'aug1', 'aug2', 'aug4', 'aug3']
